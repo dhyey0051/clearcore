@@ -4,7 +4,7 @@ Clearcore uses a mix of licenses. No blanket license is granted here for the ori
 
 ## Assembly and sound
 
-[Badge Factory](https://github.com/hervestudio/badge-factory) inspired the scroll-to-assemble concept. This edition uses a separately written scene, page, positioning and input system. The comet decal is original SVG artwork. The Clearcore hardware geometry, pixel font, night artwork and launcher were made for this project.
+[Badge Factory](https://github.com/hervestudio/badge-factory) inspired the scroll-to-assemble concept. This edition uses a separately written scene, page, positioning and input system. The GAME OVER sticker was supplied by the project owner for use in Clearcore. No separate redistribution license for the artwork is granted here. The Clearcore hardware geometry, pixel font, night artwork and launcher were made for this project.
 
 Neon Switch, Moon Route, Turbo Dawn, Star Waltz and Pixel Funk were generated for Clearcore using OpenAI Sound with original instrumental prompts and no reference recording. The player uses Ogg Vorbis files. Button tones are synthesized in the browser.
 

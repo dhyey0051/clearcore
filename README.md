@@ -2,6 +2,10 @@
 
 A pocket console you build by scrolling. Arrange the loose parts on the bench, follow the board into its translucent teal shell and flip the finished handheld over to play.
 
+**[Play Clearcore live on GitHub Pages](https://dhyey0051.github.io/clearcore/)** · [Screen-only arcade](https://dhyey0051.github.io/clearcore/arcade.html)
+
+The gallery screenshots show the initial public edition; the current site restores the original GAME OVER sticker.
+
 ![Exploded parts on the assembly bench](docs/bench.png)
 
 ## Run locally

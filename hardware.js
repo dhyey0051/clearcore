@@ -95,9 +95,32 @@ export function makeHardware(world,screenMap){
  bar(pad,0,0,1.1,10,9,.86,ink);print(pad,'IN-8',0,0,1.6,9,2);
  const leads=part('Display ribbon',7,[0,0,-7.4],[-116,-83],[-110,-74]);
  for(let i=0;i<7;i++)bar(leads,i-3,-8,0,.83,37,.33,i%2?0xe49039:0xffbc51);
- const sticker=part('Comet decal',9,[0,8,-16.42],[142,-75],[24,116]);
- const img=new T.TextureLoader().load('./comet.svg');img.colorSpace=T.SRGBColorSpace;
- put(sticker,new T.PlaneGeometry(47,41),new T.MeshBasicMaterial({map:img,alphaTest:.42,side:T.DoubleSide}));
+ const sticker=part('GAME OVER sticker',9,[0,8,-16.42],[142,-75],[24,116]);
+ // Mask only the white paper connected to the corner, preserving interior highlights.
+ const paper=new T.MeshBasicMaterial({transparent:false,alphaTest:.42,side:T.DoubleSide,visible:false,toneMapped:false});
+ put(sticker,new T.PlaneGeometry(47,47),paper);
+ new T.ImageLoader().load('./game-over.jpg',source=>{
+  const surface=document.createElement('canvas');
+  const w=surface.width=source.width,h=surface.height=source.height;
+  const ctx=surface.getContext('2d');
+  ctx.drawImage(source,0,0);
+  const pixels=ctx.getImageData(0,0,w,h),rgba=pixels.data;
+  const pending=[0];
+  for(let cursor=0;cursor<pending.length;cursor++){
+   const p=pending[cursor],i=p*4;
+   if(!rgba[i+3]||Math.min(rgba[i],rgba[i+1],rgba[i+2])<202)continue;
+   rgba[i+3]=0;
+   if(p>=w)pending.push(p-w);
+   if(p+w<w*h)pending.push(p+w);
+   if(p%w!==0)pending.push(p-1);
+   if(p%w!==w-1)pending.push(p+1);
+  }
+  ctx.putImageData(pixels,0,0);
+  paper.map=new T.CanvasTexture(surface);
+  paper.map.colorSpace=T.SRGBColorSpace;
+  paper.map.anisotropy=4;
+  paper.visible=paper.needsUpdate=true;
+ });
  const caps=[kit.dpad,kit.a,kit.b,...kit.auxiliaries];
  const coords=[...kit.buttons,...kit.auxPositions];
  for(let i=0;i<caps.length;i++){

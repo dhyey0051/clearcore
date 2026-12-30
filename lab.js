@@ -14,7 +14,7 @@ const list=[
  ['logic','Logic','Follow the traces','Gold contacts line both edges of the logic board. Look for the small square processor at the center.','Logic module · CC-81'],
  ['wiring','Wiring','Connect the screen','The amber ribbon links the display to the electronics on the opposite side.','Flexible ribbon'],
  ['test','Screen test','First light','The cartridge selector wakes up. Check the four corners of the picture before the halves meet.','4:3 color display'],
- ['seal','Finish','A finishing touch','The halves meet along the outer seam. Scroll a little further to reveal the comet on the back.','Comet edition'],
+ ['seal','Finish','A finishing touch','The halves meet along the outer seam. Scroll a little further to reveal the GAME OVER sticker on the back.','GAME OVER'],
  ['finished','Console','Made of parts. Full of life.','Select Play, then use the D-pad and Start. Press Up from the first row for music and settings.']
 ];
 const stage=$('.stage'),canvas=$('canvas'),dialog=$('dialog');
