@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clearcore · Assembly Lab</title>
+<meta name="description" content="Build a translucent handheld as you scroll, then play its seven cartridges.">
+<link rel="stylesheet" href="lab.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<section id="cover">
+ <div class="strip">CC–01 / COLOR SYSTEM / 07 CARTS</div>
+ <div class="title"><b>HANDHELD ASSEMBLY MANUAL</b><h1>CLEARCORE <i>A</i> ASSEMBLY LAB</h1><p>Eight inputs. Seven cartridges.<br>Build the handheld, then play it.</p></div>
+ <div class="actions"><a class="key" href="#bench">BUILD CONSOLE</a><a href="arcade.html">Screen-only arcade</a></div>
+</section>
+<header><a class="brand" href="#cover">CLEAR<br>CORE</a><nav><a href="#bench">Bench</a><a href="#wiring">Wiring</a><a href="#finished">Console</a><a href="game-credits.html">Credits</a></nav></header>
+<main></main>
+<div class="stage"><canvas tabindex="0" aria-label="Interactive 3D handheld. Use arrow keys, Z, X, Enter and Escape."></canvas><output hidden></output></div>
+<div id="benchNote">Choose a part to inspect it. Drag to rearrange. <button id="tidy">Reset mat</button></div>
+<div id="playbar"><button id="close">Exit play</button></div>
+<details id="help"><summary>Controls</summary><p>Arrows / WASD · Move<br>Z / Space · A &nbsp; X · B<br>Enter · Start &nbsp; Esc · Back<br>Shift · Select &nbsp; Tab · Change focus</p><p>Up from the first row opens Settings and Music. Use left and right to change tracks. Press Z to play or pause.</p><a href="arcade.html">Screen-only arcade</a></details>
+<footer><button id="steps"></button><progress max="10" value="0"></progress><span></span><button aria-label="Previous step" id="prev">▲</button><button aria-label="Next step" id="next">▼</button></footer>
+<dialog><form method="dialog"><button aria-label="Close" value="close">✕</button></form><h2>Assembly steps</h2><nav></nav></dialog>
+<aside hidden>3D is unavailable. <a href="arcade.html">Play the screen-only arcade</a></aside>
+<script type="module" src="lab.js"></script>
+</body></html>

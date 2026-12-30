@@ -1,0 +1,18 @@
+# Clearcore cartridge library — third-party credits
+
+The Clearcore handheld, graphical cartridge launcher, controller adapter, and assembly experience are separate from the games listed below. These games are adaptations of existing open-source projects, **not** represented as games created entirely by Clearcore.
+
+| Cartridge | Upstream project / author | Pinned revision | License and Clearcore changes |
+|---|---|---|---|
+| EMBERVALE | [Embervale – Nicholas Aryel Ferreira](https://github.com/NicholasAryelFerreira/embervale) | [4f6f53f](https://github.com/NicholasAryelFerreira/embervale/commit/4f6f53f4f847118ba58e478e5edb0ba930d048ec) | MIT · Full gameplay, map, original pixel sprites, quest and NPC systems adapted to a handheld canvas, scoped saves and buttons. Music/audio omitted. [Notice](licenses/embervale-LICENSE.txt) |
+| APEX RUN | [JavaScript Racer – Jake Gordon](https://github.com/jakesgordon/javascript-racer) | [3e8a060](https://github.com/jakesgordon/javascript-racer/commit/3e8a060b5900755db27f899612a74a77427c853e) | MIT · Original upstream projection math, road/curve generator, interpolation adapted for a motorcycle racer. Clearcore pixel landscapes, motorcycle sprites, rival traffic and HUD original. No upstream image or music assets. [Notice](licenses/racer-LICENSE.txt) |
+| SNAKE | [Snake – adrianov](https://github.com/adrianov/snake) | [7a6aa02](https://github.com/adrianov/snake/commit/7a6aa02fbaf206d36e9ec68b0ce52f576940aebe) | MIT · Original Snake class movement, growing and collision mechanics; Clearcore screen grid, fruit, scoring, HUD and controls. [Notice](licenses/snake-LICENSE.txt) |
+| NEBULA 9 | [Nebula-9 – coderizzer](https://github.com/coderizzer/nebula-9) | [4d86d77](https://github.com/coderizzer/nebula-9/commit/4d86d7746e961fe7beac2679c6e8756cddbed0e6) | MIT · Actual wave/entity systems and original code-rendered pixel graphics, adapted to the handheld canvas and solo controller input. Music and audio omitted. [Notice](licenses/nebula-LICENSE.txt) |
+| DUNGEON | [Dungeon Engine – Suman Kayal](https://github.com/sumankayal247/Dungeon-engine) | [0547175](https://github.com/sumankayal247/Dungeon-engine/commit/05471756cc3e27b2f1bdb0d04863b78f06ca1dfe) | MIT · Actual map, gameplay, enemies, collision, and original code-rendered pixel sprites. Adapted aim controls, canvas, camera, HUD; editor and music/audio omitted. [Notice](licenses/dungeon-LICENSE.txt) |
+| BREAKOUT | [HTML5 Breakout – toivjon](https://github.com/toivjon/html5-breakout) | [9152fcb](https://github.com/toivjon/html5-breakout/commit/9152fcb01702e017440fbb9bf277c74eda6dc680) | MIT · Genuine breakout court, ball/paddle and brick physics, adapted to isolated input and one-player handheld layout. [Notice](licenses/breakout-LICENSE.txt) |
+
+All six original MIT license notices are retained exactly in the `licenses/` directory. No game requires an external server, login, cross-origin iframe, remote asset, or network runtime dependency. Games are deliberately silent in this build.
+
+## Bonus cartridge: CIRCUIT LAB (DOOM engine)
+
+Created as a separate cartridge using the genuine GPLv2 Chocolate Doom WebAssembly engine, BSD-licensed MiniWAD data, and three original maps. The engine copyright and source archive, WAD builder, BSD asset license, and full provenance are bundled under [doom/CREDITS.md](doom/CREDITS.md). The corresponding engine source archive is [available here](doom/engine-source-a77edfd8.tar.gz); [GPL v2 license](doom/GPL-2.0.txt) and [MiniWAD BSD license](doom/MINIWAD-BSD.txt) are included. No commercial Doom WAD or copyrighted music is included. The separately loaded engine does not require an external network service.
